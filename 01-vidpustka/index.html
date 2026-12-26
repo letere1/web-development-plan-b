@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Калькулятор початку, завершення і тривалості відпустки">
+  <title>Калькулятор відпустки</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Калькулятор відпустки</h1>
+    <form id="calculator">
+      <label>Що визначити
+        <select id="mode">
+          <option value="length">Тривалість відпустки</option>
+          <option value="end">Дату завершення</option>
+          <option value="start">Дату початку</option>
+        </select>
+      </label>
+      <div class="dates">
+        <label id="start-label">Початок<input id="start" type="date" min="0001-01-01" max="9999-12-31" required></label>
+        <label id="end-label">Завершення<input id="end" type="date" min="0001-01-01" max="9999-12-31" required></label>
+        <label id="length-label" hidden>Тривалість, днів<input id="length" type="number" min="1" max="3652059" step="1" required disabled></label>
+      </div>
+      <label>Святковий день
+        <input id="holiday" type="date" min="0001-01-01" max="9999-12-31" aria-describedby="holiday-help">
+      </label>
+      <p id="holiday-help">Додані дати не зараховуються до тривалості відпустки.</p>
+      <button type="button" id="add-holiday">Додати святковий день</button>
+      <ul id="holidays" aria-label="Вибрані святкові дні"></ul>
+      <button type="submit">Розрахувати</button>
+    </form>
+    <output id="result" aria-live="polite"></output>
+  </main>
+</body>
+</html>

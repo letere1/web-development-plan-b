@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Посібник з організації файлів для навчального проєкту.">
+  <title>Порядок у папках</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Перейти до змісту</a>
+  <header>
+    <nav class="wrap" aria-label="Розділи сайту">
+      <a href="#guide">Структура проєкту</a>
+      <a href="#practice">Практика</a>
+      <a href="#faq">Запитання</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="hero">
+      <h1>Порядок у папках</h1>
+      <p>Структуру папок варто визначити до початку роботи. Тоді під час здачі простіше знайти останню версію звіту та перевірити, що до архіву потрапив увесь код.</p>
+      <a class="button" href="#practice">До практики</a>
+    </section>
+    <section id="guide">
+      <h2>Структура проєкту</h2>
+      <div class="cards">
+        <article>
+          <h3>src/</h3>
+          <p>Зберігайте тут вихідний код. Тримайте пов’язані файли в одному модулі.</p>
+        </article>
+        <article>
+          <h3>assets/</h3>
+          <p>Збирайте ілюстрації та інші матеріали, потрібні для запуску проєкту.</p>
+        </article>
+        <article>
+          <h3>docs/</h3>
+          <p>Покладіть звіт, скріншоти та інструкцію, коли вони потрібні окремо від коду.</p>
+        </article>
+      </div>
+    </section>
+    <section id="practice">
+      <h2>Підготовка до здачі</h2>
+      <ol>
+        <li>Створіть папку проєкту та три підпапки з прикладу.</li>
+        <li>Залиште в корені README.md з призначенням проєкту й способом запуску.</li>
+        <li>Розпакуйте копію архіву в іншу папку і перевірте, що відносні посилання та запуск працюють.</li>
+      </ol>
+    </section>
+    <section id="faq">
+      <h2>Поширені запитання</h2>
+      <details>
+        <summary>Як назвати фінальний звіт?</summary>
+        <p>Додайте номер роботи й тему. Для проміжних версій використовуйте номер версії або дату.</p>
+      </details>
+      <details>
+        <summary>Що виключити з архіву?</summary>
+        <p>Перед пакуванням перегляньте тимчасові файли, секрети та видані інструментами кеші.</p>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Калькулятор найближчого поповнення регулярного платежу">
+  <title>Розклад платежів</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Розклад платежів</h1>
+    <form id="calculator">
+      <label>Поточний баланс, грн <input id="balance" type="number" min="0" step="0.01" max="1000000000" placeholder="655" required></label>
+      <label>Поточна дата <input id="today" type="date" min="0001-01-01" max="9999-12-31" required></label>
+      <label>Місячний тариф, грн <input id="fee" type="number" min="0.01" step="0.01" max="1000000000" placeholder="300" required></label>
+      <label>День списання
+        <select id="day"><option value="">Останній день місяця</option></select>
+      </label>
+      <p>Якщо обраного числа в місяці немає, списання припадає на його останній день.</p>
+      <button type="submit">Розрахувати дату поповнення</button>
+    </form>
+    <output id="result" aria-live="polite"></output>
+  </main>
+</body>
+</html>
